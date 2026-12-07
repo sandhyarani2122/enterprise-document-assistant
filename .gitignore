@@ -1,4 +1,23 @@
-# Byte-compiled / optimized / DLL files
+git add# Byte-compiled / optimized / DLL files
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ChromaDB
+chroma_db/
+chroma_Db/
+
+# Streamlit cache
+.streamlit/
+
+# VS Code
+.vscode/
+
 __pycache__/
 *.py[codz]
 *$py.class
