@@ -1,9 +1,6 @@
 import streamlit as st
-from enterprise_document_assistant.complete_rag import (
-    CHROMA_DB_PATH,
-    ask_question,
-    debug_info
-)
+from enterprise_document_assistant.complete_rag import ask_question
+
 
 st.set_page_config(
     page_title="Enterprise Document Assistant",
@@ -23,7 +20,7 @@ st.markdown(
     - Product Documentation
     """
 )
-st.write(debug_info())
+
 with st.sidebar:
     st.header("Sample Questions")
 

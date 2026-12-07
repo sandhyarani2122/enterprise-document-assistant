@@ -29,17 +29,12 @@ def ask_question(query: str) -> str:
     context = "\n\n".join(document.page_content for document in documents)
     prompt = f"""You are an enterprise document assistant.Answer only from the provided context.If the answer is not present in the context, respond exactly:
     "I don't have enough information to answer the question." Context:{context} Question:{query}"""
-
+    # we can use either Gemini or Groq for answering the question. Here, we are using Groq.
     gemini = ChatGoogleGenerativeAI(model="gemini-3.6-flash")
     groq=ChatGroq(model="openai/gpt-oss-20b")
     response = groq.invoke(prompt)
     return response.text.strip()
-def debug_info():
-    return {
-        "path": str(CHROMA_DB_PATH),
-        "exists": CHROMA_DB_PATH.exists(),
-        "vector_count": vector_store._collection.count()
-    }
+
 
 if __name__ == "__main__":
     user_query = input("Ask a question: ").strip()
