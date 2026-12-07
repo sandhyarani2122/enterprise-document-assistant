@@ -5,6 +5,8 @@ interface retrieves relevant document passages from ChromaDB and sends the
 retrieved context to an LLM to produce a grounded answer.
 
 ## Architecture
+
+```text
 PDF Documents
       ↓
 PyPDFLoader
@@ -20,6 +22,7 @@ Similarity Search (Top K Chunks)
 Groq LLM
       ↓
 Streamlit UI
+```
 
 ## Features
 
