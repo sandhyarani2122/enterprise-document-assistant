@@ -9,8 +9,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # ChromaDB
-chroma_db/
-chroma_Db/
+
 
 # Streamlit cache
 .streamlit/
