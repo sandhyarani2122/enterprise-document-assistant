@@ -4,6 +4,9 @@ An enterprise retrieval-augmented generation (RAG) application that answers ques
 interface retrieves relevant document passages from ChromaDB and sends the
 retrieved context to an LLM to produce a grounded answer.
 
+## Live Demo
+https://rag-assistant-12.streamlit.app
+
 ## Architecture
 
 ```text
