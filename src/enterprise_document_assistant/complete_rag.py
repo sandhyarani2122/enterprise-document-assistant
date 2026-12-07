@@ -9,7 +9,7 @@ from langchain_google_genai import (
 from langchain_groq import ChatGroq
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-CHROMA_DB_PATH = PROJECT_ROOT / "chroma_db"
+CHROMA_DB_PATH = PROJECT_ROOT / "chroma_Db"
 
 load_dotenv()
 
