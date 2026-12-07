@@ -1,5 +1,9 @@
 import streamlit as st
-from enterprise_document_assistant.complete_rag import ask_question
+from enterprise_document_assistant.complete_rag import (
+    CHROMA_DB_PATH,
+    ask_question,
+    debug_info
+)
 
 st.set_page_config(
     page_title="Enterprise Document Assistant",
@@ -19,7 +23,7 @@ st.markdown(
     - Product Documentation
     """
 )
-
+st.write(debug_info())
 with st.sidebar:
     st.header("Sample Questions")
 
@@ -49,6 +53,7 @@ if st.button("Ask", type="primary"):
             answer = ask_question(question.strip())
 
         st.session_state["answer"] = answer
+        
 
 st.subheader("Answer")
 

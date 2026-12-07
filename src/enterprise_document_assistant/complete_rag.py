@@ -34,7 +34,12 @@ def ask_question(query: str) -> str:
     groq=ChatGroq(model="openai/gpt-oss-20b")
     response = groq.invoke(prompt)
     return response.text.strip()
-
+def debug_info():
+    return {
+        "path": str(CHROMA_DB_PATH),
+        "exists": CHROMA_DB_PATH.exists(),
+        "vector_count": vector_store._collection.count()
+    }
 
 if __name__ == "__main__":
     user_query = input("Ask a question: ").strip()
