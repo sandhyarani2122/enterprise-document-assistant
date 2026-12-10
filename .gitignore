@@ -9,6 +9,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # ChromaDB
+temp_chroma_db/
 
 
 # Streamlit cache
@@ -16,6 +17,10 @@ __pycache__/
 
 # VS Code
 .vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
 
 __pycache__/
 *.py[codz]

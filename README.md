@@ -33,6 +33,7 @@ Streamlit UI
 - Retrieve the most relevant PDF passages with vector similarity search
 - Generate answers strictly from retrieved context
 - Use a built-in sample set of enterprise documents
+- Upload and index multiple PDFs in a session-specific ChromaDB collection
 - Run through an interactive Streamlit interface
 - Provide a fallback response when the documents do not contain an answer
 
@@ -59,6 +60,7 @@ enterprise-document-assistant/
 │   ├── embedding_vdb.ipynb    # Embedding and ChromaDB creation
 │   └── retrival.ipynb         # Retrieval examples
 ├── chroma_Db/                 # Persistent local vector database
+├── temp_chroma_db/            # Temporary per-session uploaded PDF indexes
 ├── src/
 │   └── enterprise_document_assistant/
 │       ├── app.py             # Streamlit application
@@ -119,6 +121,10 @@ uv run streamlit run src/enterprise_document_assistant/app.py
 
 Open the local URL printed by Streamlit, usually
 `http://localhost:8501`, enter a question, and select **Ask**.
+The sidebar's **Upload PDFs** section accepts multiple PDFs. Select
+**Index uploaded PDFs** to build a separate session-specific index; questions
+then use that index until **Use default documents** is selected. The existing
+`chroma_Db/` database remains unchanged and is used by default.
 
 The app also supports questions through the module entry point:
 
